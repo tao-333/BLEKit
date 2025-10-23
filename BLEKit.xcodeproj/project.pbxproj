@@ -1,0 +1,650 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9320EC742EAA08F3005DF1E9 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320EC732EAA08F3005DF1E9 /* AppDelegate.m */; };
+		9320EC772EAA08F3005DF1E9 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320EC762EAA08F3005DF1E9 /* SceneDelegate.m */; };
+		9320EC7A2EAA08F3005DF1E9 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320EC792EAA08F3005DF1E9 /* ViewController.m */; };
+		9320EC7D2EAA08F3005DF1E9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9320EC7B2EAA08F3005DF1E9 /* Main.storyboard */; };
+		9320EC7F2EAA08F7005DF1E9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9320EC7E2EAA08F7005DF1E9 /* Assets.xcassets */; };
+		9320EC822EAA08F7005DF1E9 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9320EC802EAA08F7005DF1E9 /* LaunchScreen.storyboard */; };
+		9320EC852EAA08F7005DF1E9 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320EC842EAA08F7005DF1E9 /* main.m */; };
+		9320EC8F2EAA08F7005DF1E9 /* BLEKitTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320EC8E2EAA08F7005DF1E9 /* BLEKitTests.m */; };
+		9320EC992EAA08F7005DF1E9 /* BLEKitUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320EC982EAA08F7005DF1E9 /* BLEKitUITests.m */; };
+		9320EC9B2EAA08F7005DF1E9 /* BLEKitUITestsLaunchTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320EC9A2EAA08F7005DF1E9 /* BLEKitUITestsLaunchTests.m */; };
+		9320ECB52EAA0935005DF1E9 /* BLEProtocol_A.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320ECAA2EAA0935005DF1E9 /* BLEProtocol_A.m */; };
+		9320ECB62EAA0935005DF1E9 /* BLEToy.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320ECAC2EAA0935005DF1E9 /* BLEToy.m */; };
+		9320ECB72EAA0935005DF1E9 /* BLEProtocol.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320ECAE2EAA0935005DF1E9 /* BLEProtocol.m */; };
+		9320ECB82EAA0935005DF1E9 /* CBPeripheral+BLECenter.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320ECB02EAA0935005DF1E9 /* CBPeripheral+BLECenter.m */; };
+		9320ECB92EAA0935005DF1E9 /* BLECommunicator.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320ECB12EAA0935005DF1E9 /* BLECommunicator.m */; };
+		9320ECBA2EAA0935005DF1E9 /* BLEManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 9320ECB42EAA0935005DF1E9 /* BLEManager.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9320EC8B2EAA08F7005DF1E9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9320EC672EAA08F3005DF1E9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9320EC6E2EAA08F3005DF1E9;
+			remoteInfo = BLEKit;
+		};
+		9320EC952EAA08F7005DF1E9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9320EC672EAA08F3005DF1E9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9320EC6E2EAA08F3005DF1E9;
+			remoteInfo = BLEKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9320EC6F2EAA08F3005DF1E9 /* BLEKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BLEKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9320EC722EAA08F3005DF1E9 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		9320EC732EAA08F3005DF1E9 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		9320EC752EAA08F3005DF1E9 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		9320EC762EAA08F3005DF1E9 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		9320EC782EAA08F3005DF1E9 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		9320EC792EAA08F3005DF1E9 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		9320EC7C2EAA08F3005DF1E9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		9320EC7E2EAA08F7005DF1E9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9320EC812EAA08F7005DF1E9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		9320EC832EAA08F7005DF1E9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9320EC842EAA08F7005DF1E9 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		9320EC8A2EAA08F7005DF1E9 /* BLEKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BLEKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9320EC8E2EAA08F7005DF1E9 /* BLEKitTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BLEKitTests.m; sourceTree = "<group>"; };
+		9320EC942EAA08F7005DF1E9 /* BLEKitUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BLEKitUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9320EC982EAA08F7005DF1E9 /* BLEKitUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BLEKitUITests.m; sourceTree = "<group>"; };
+		9320EC9A2EAA08F7005DF1E9 /* BLEKitUITestsLaunchTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BLEKitUITestsLaunchTests.m; sourceTree = "<group>"; };
+		9320ECA82EAA0935005DF1E9 /* BLECommunicator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BLECommunicator.h; sourceTree = "<group>"; };
+		9320ECA92EAA0935005DF1E9 /* CBPeripheral+BLECenter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "CBPeripheral+BLECenter.h"; sourceTree = "<group>"; };
+		9320ECAA2EAA0935005DF1E9 /* BLEProtocol_A.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BLEProtocol_A.m; sourceTree = "<group>"; };
+		9320ECAB2EAA0935005DF1E9 /* BLEProtocol.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BLEProtocol.h; sourceTree = "<group>"; };
+		9320ECAC2EAA0935005DF1E9 /* BLEToy.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BLEToy.m; sourceTree = "<group>"; };
+		9320ECAD2EAA0935005DF1E9 /* BLEManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BLEManager.h; sourceTree = "<group>"; };
+		9320ECAE2EAA0935005DF1E9 /* BLEProtocol.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BLEProtocol.m; sourceTree = "<group>"; };
+		9320ECAF2EAA0935005DF1E9 /* BLEProtocol_A.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BLEProtocol_A.h; sourceTree = "<group>"; };
+		9320ECB02EAA0935005DF1E9 /* CBPeripheral+BLECenter.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "CBPeripheral+BLECenter.m"; sourceTree = "<group>"; };
+		9320ECB12EAA0935005DF1E9 /* BLECommunicator.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BLECommunicator.m; sourceTree = "<group>"; };
+		9320ECB22EAA0935005DF1E9 /* BLEError.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BLEError.h; sourceTree = "<group>"; };
+		9320ECB32EAA0935005DF1E9 /* BLEToy.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BLEToy.h; sourceTree = "<group>"; };
+		9320ECB42EAA0935005DF1E9 /* BLEManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BLEManager.m; sourceTree = "<group>"; };
+		9320ECBB2EAA0988005DF1E9 /* BLEKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BLEKit.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9320EC6C2EAA08F3005DF1E9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9320EC872EAA08F7005DF1E9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9320EC912EAA08F7005DF1E9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9320EC662EAA08F3005DF1E9 = {
+			isa = PBXGroup;
+			children = (
+				9320EC712EAA08F3005DF1E9 /* BLEKit */,
+				9320EC8D2EAA08F7005DF1E9 /* BLEKitTests */,
+				9320EC972EAA08F7005DF1E9 /* BLEKitUITests */,
+				9320EC702EAA08F3005DF1E9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9320EC702EAA08F3005DF1E9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9320EC6F2EAA08F3005DF1E9 /* BLEKit.app */,
+				9320EC8A2EAA08F7005DF1E9 /* BLEKitTests.xctest */,
+				9320EC942EAA08F7005DF1E9 /* BLEKitUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9320EC712EAA08F3005DF1E9 /* BLEKit */ = {
+			isa = PBXGroup;
+			children = (
+				9320ECA72EAA0935005DF1E9 /* classes */,
+				9320EC722EAA08F3005DF1E9 /* AppDelegate.h */,
+				9320EC732EAA08F3005DF1E9 /* AppDelegate.m */,
+				9320EC752EAA08F3005DF1E9 /* SceneDelegate.h */,
+				9320EC762EAA08F3005DF1E9 /* SceneDelegate.m */,
+				9320EC782EAA08F3005DF1E9 /* ViewController.h */,
+				9320EC792EAA08F3005DF1E9 /* ViewController.m */,
+				9320EC7B2EAA08F3005DF1E9 /* Main.storyboard */,
+				9320EC7E2EAA08F7005DF1E9 /* Assets.xcassets */,
+				9320EC802EAA08F7005DF1E9 /* LaunchScreen.storyboard */,
+				9320EC832EAA08F7005DF1E9 /* Info.plist */,
+				9320EC842EAA08F7005DF1E9 /* main.m */,
+			);
+			path = BLEKit;
+			sourceTree = "<group>";
+		};
+		9320EC8D2EAA08F7005DF1E9 /* BLEKitTests */ = {
+			isa = PBXGroup;
+			children = (
+				9320EC8E2EAA08F7005DF1E9 /* BLEKitTests.m */,
+			);
+			path = BLEKitTests;
+			sourceTree = "<group>";
+		};
+		9320EC972EAA08F7005DF1E9 /* BLEKitUITests */ = {
+			isa = PBXGroup;
+			children = (
+				9320EC982EAA08F7005DF1E9 /* BLEKitUITests.m */,
+				9320EC9A2EAA08F7005DF1E9 /* BLEKitUITestsLaunchTests.m */,
+			);
+			path = BLEKitUITests;
+			sourceTree = "<group>";
+		};
+		9320ECA72EAA0935005DF1E9 /* classes */ = {
+			isa = PBXGroup;
+			children = (
+				9320ECA82EAA0935005DF1E9 /* BLECommunicator.h */,
+				9320ECB12EAA0935005DF1E9 /* BLECommunicator.m */,
+				9320ECB22EAA0935005DF1E9 /* BLEError.h */,
+				9320ECAD2EAA0935005DF1E9 /* BLEManager.h */,
+				9320ECB42EAA0935005DF1E9 /* BLEManager.m */,
+				9320ECAF2EAA0935005DF1E9 /* BLEProtocol_A.h */,
+				9320ECAA2EAA0935005DF1E9 /* BLEProtocol_A.m */,
+				9320ECAB2EAA0935005DF1E9 /* BLEProtocol.h */,
+				9320ECAE2EAA0935005DF1E9 /* BLEProtocol.m */,
+				9320ECB32EAA0935005DF1E9 /* BLEToy.h */,
+				9320ECAC2EAA0935005DF1E9 /* BLEToy.m */,
+				9320ECA92EAA0935005DF1E9 /* CBPeripheral+BLECenter.h */,
+				9320ECB02EAA0935005DF1E9 /* CBPeripheral+BLECenter.m */,
+				9320ECBB2EAA0988005DF1E9 /* BLEKit.h */,
+			);
+			path = classes;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9320EC6E2EAA08F3005DF1E9 /* BLEKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9320EC9E2EAA08F7005DF1E9 /* Build configuration list for PBXNativeTarget "BLEKit" */;
+			buildPhases = (
+				9320EC6B2EAA08F3005DF1E9 /* Sources */,
+				9320EC6C2EAA08F3005DF1E9 /* Frameworks */,
+				9320EC6D2EAA08F3005DF1E9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BLEKit;
+			productName = BLEKit;
+			productReference = 9320EC6F2EAA08F3005DF1E9 /* BLEKit.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9320EC892EAA08F7005DF1E9 /* BLEKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9320ECA12EAA08F7005DF1E9 /* Build configuration list for PBXNativeTarget "BLEKitTests" */;
+			buildPhases = (
+				9320EC862EAA08F7005DF1E9 /* Sources */,
+				9320EC872EAA08F7005DF1E9 /* Frameworks */,
+				9320EC882EAA08F7005DF1E9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9320EC8C2EAA08F7005DF1E9 /* PBXTargetDependency */,
+			);
+			name = BLEKitTests;
+			productName = BLEKitTests;
+			productReference = 9320EC8A2EAA08F7005DF1E9 /* BLEKitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9320EC932EAA08F7005DF1E9 /* BLEKitUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9320ECA42EAA08F7005DF1E9 /* Build configuration list for PBXNativeTarget "BLEKitUITests" */;
+			buildPhases = (
+				9320EC902EAA08F7005DF1E9 /* Sources */,
+				9320EC912EAA08F7005DF1E9 /* Frameworks */,
+				9320EC922EAA08F7005DF1E9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9320EC962EAA08F7005DF1E9 /* PBXTargetDependency */,
+			);
+			name = BLEKitUITests;
+			productName = BLEKitUITests;
+			productReference = 9320EC942EAA08F7005DF1E9 /* BLEKitUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9320EC672EAA08F3005DF1E9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					9320EC6E2EAA08F3005DF1E9 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					9320EC892EAA08F7005DF1E9 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 9320EC6E2EAA08F3005DF1E9;
+					};
+					9320EC932EAA08F7005DF1E9 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 9320EC6E2EAA08F3005DF1E9;
+					};
+				};
+			};
+			buildConfigurationList = 9320EC6A2EAA08F3005DF1E9 /* Build configuration list for PBXProject "BLEKit" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9320EC662EAA08F3005DF1E9;
+			productRefGroup = 9320EC702EAA08F3005DF1E9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9320EC6E2EAA08F3005DF1E9 /* BLEKit */,
+				9320EC892EAA08F7005DF1E9 /* BLEKitTests */,
+				9320EC932EAA08F7005DF1E9 /* BLEKitUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9320EC6D2EAA08F3005DF1E9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9320EC822EAA08F7005DF1E9 /* LaunchScreen.storyboard in Resources */,
+				9320EC7F2EAA08F7005DF1E9 /* Assets.xcassets in Resources */,
+				9320EC7D2EAA08F3005DF1E9 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9320EC882EAA08F7005DF1E9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9320EC922EAA08F7005DF1E9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9320EC6B2EAA08F3005DF1E9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9320EC7A2EAA08F3005DF1E9 /* ViewController.m in Sources */,
+				9320EC742EAA08F3005DF1E9 /* AppDelegate.m in Sources */,
+				9320ECB72EAA0935005DF1E9 /* BLEProtocol.m in Sources */,
+				9320ECB82EAA0935005DF1E9 /* CBPeripheral+BLECenter.m in Sources */,
+				9320EC852EAA08F7005DF1E9 /* main.m in Sources */,
+				9320ECB92EAA0935005DF1E9 /* BLECommunicator.m in Sources */,
+				9320EC772EAA08F3005DF1E9 /* SceneDelegate.m in Sources */,
+				9320ECBA2EAA0935005DF1E9 /* BLEManager.m in Sources */,
+				9320ECB62EAA0935005DF1E9 /* BLEToy.m in Sources */,
+				9320ECB52EAA0935005DF1E9 /* BLEProtocol_A.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9320EC862EAA08F7005DF1E9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9320EC8F2EAA08F7005DF1E9 /* BLEKitTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9320EC902EAA08F7005DF1E9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9320EC992EAA08F7005DF1E9 /* BLEKitUITests.m in Sources */,
+				9320EC9B2EAA08F7005DF1E9 /* BLEKitUITestsLaunchTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9320EC8C2EAA08F7005DF1E9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9320EC6E2EAA08F3005DF1E9 /* BLEKit */;
+			targetProxy = 9320EC8B2EAA08F7005DF1E9 /* PBXContainerItemProxy */;
+		};
+		9320EC962EAA08F7005DF1E9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9320EC6E2EAA08F3005DF1E9 /* BLEKit */;
+			targetProxy = 9320EC952EAA08F7005DF1E9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		9320EC7B2EAA08F3005DF1E9 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				9320EC7C2EAA08F3005DF1E9 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		9320EC802EAA08F7005DF1E9 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				9320EC812EAA08F7005DF1E9 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		9320EC9C2EAA08F7005DF1E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		9320EC9D2EAA08F7005DF1E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9320EC9F2EAA08F7005DF1E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WKH6T42JMK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BLEKit/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = xietao.BLEKit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9320ECA02EAA08F7005DF1E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WKH6T42JMK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BLEKit/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = xietao.BLEKit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9320ECA22EAA08F7005DF1E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WKH6T42JMK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = xietao.BLEKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BLEKit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BLEKit";
+			};
+			name = Debug;
+		};
+		9320ECA32EAA08F7005DF1E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WKH6T42JMK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = xietao.BLEKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BLEKit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BLEKit";
+			};
+			name = Release;
+		};
+		9320ECA52EAA08F7005DF1E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WKH6T42JMK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = xietao.BLEKitUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BLEKit;
+			};
+			name = Debug;
+		};
+		9320ECA62EAA08F7005DF1E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WKH6T42JMK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = xietao.BLEKitUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BLEKit;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9320EC6A2EAA08F3005DF1E9 /* Build configuration list for PBXProject "BLEKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9320EC9C2EAA08F7005DF1E9 /* Debug */,
+				9320EC9D2EAA08F7005DF1E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9320EC9E2EAA08F7005DF1E9 /* Build configuration list for PBXNativeTarget "BLEKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9320EC9F2EAA08F7005DF1E9 /* Debug */,
+				9320ECA02EAA08F7005DF1E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9320ECA12EAA08F7005DF1E9 /* Build configuration list for PBXNativeTarget "BLEKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9320ECA22EAA08F7005DF1E9 /* Debug */,
+				9320ECA32EAA08F7005DF1E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9320ECA42EAA08F7005DF1E9 /* Build configuration list for PBXNativeTarget "BLEKitUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9320ECA52EAA08F7005DF1E9 /* Debug */,
+				9320ECA62EAA08F7005DF1E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9320EC672EAA08F3005DF1E9 /* Project object */;
+}
